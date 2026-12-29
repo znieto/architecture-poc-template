@@ -1,0 +1,5 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../ArchitecturePoc.Application/ArchitecturePoc.Application.csproj" />
+  </ItemGroup>
+</Project>

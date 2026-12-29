@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ArchitecturePoc.Domain/ArchitecturePoc.Domain.csproj" />
+    <Project Path="src/ArchitecturePoc.Application/ArchitecturePoc.Application.csproj" />
+    <Project Path="src/ArchitecturePoc.Infrastructure/ArchitecturePoc.Infrastructure.csproj" />
+    <Project Path="src/ArchitecturePoc.Api/ArchitecturePoc.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ArchitecturePoc.UnitTests/ArchitecturePoc.UnitTests.csproj" />
+    <Project Path="tests/ArchitecturePoc.IntegrationTests/ArchitecturePoc.IntegrationTests.csproj" />
+    <Project Path="tests/ArchitecturePoc.ArchitectureTests/ArchitecturePoc.ArchitectureTests.csproj" />
+  </Folder>
+</Solution>
